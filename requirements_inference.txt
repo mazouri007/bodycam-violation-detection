@@ -1,0 +1,13 @@
+ultralytics==8.0.239
+torch==2.1.2
+torchvision==0.16.2
+mmengine==0.10.7
+mmcv==2.1.0
+mmaction2==1.2.0
+mmdet==3.2.0
+opencv-python==4.13.0
+numpy==1.24.4
+moviepy==1.0.3
+decord==0.6.0
+pyyaml
+Pillow

@@ -1,0 +1,33 @@
+{
+  "static_yolo": {
+    "weights": "models/static_yolo/best.pt",
+    "class_names": [
+      "cige"
+    ],
+    "imgsz": 960,
+    "conf": 0.6,
+    "iou": 0.7
+  },
+  "dynamic_coarse_mmaction2": {
+    "config": "models/dynamic_coarse_mmaction2/mmaction_backbone_config_flat.py",
+    "checkpoint": "models/dynamic_coarse_mmaction2/best_model.pt",
+    "yolo_bootstrap": "models/dynamic_coarse_mmaction2/yolo_backbone_bootstrap.pt",
+    "labels": [
+      "non_fight",
+      "fight"
+    ],
+    "num_segments": 8,
+    "image_size": 224
+  },
+  "dynamic_fine_slowonly": {
+    "config": "models/dynamic_fine_slowonly/configs/detection/slowonly/slowonly_k700-pre-r50_8xb8-8x8x1-10e_ava-kinetics-rgb.py",
+    "checkpoint": "models/dynamic_fine_slowonly/checkpoints/slowonly_k700-pre-r50_8xb8-8x8x1-10e_ava-kinetics-rgb_20221205-16a01c37.pth",
+    "det_config": "models/dynamic_fine_slowonly/detector_configs/faster-rcnn_r50_fpn_2x_coco_infer.py",
+    "det_checkpoint": "models/dynamic_fine_slowonly/checkpoints/faster_rcnn_r50_fpn_fp16_1x_coco_20200204-d4dc1471.pth",
+    "label_map": "models/dynamic_fine_slowonly/labels/ava_label_map.txt",
+    "action_score_thr": 0.1,
+    "det_score_thr": 0.9,
+    "max_num_labels": 3,
+    "output_fps": 6
+  }
+}

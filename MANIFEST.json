@@ -1,0 +1,40 @@
+{
+  "package_name": "bodycam_violation_demo",
+  "portable": true,
+  "runtime_entrypoints": [
+    "run_demo.py",
+    "START.sh",
+    "verify_portable.py"
+  ],
+  "runtime_models": {
+    "static": [
+      "models/static_yolo/best.pt",
+      "vendor/ultralytics_yolo26/ultralytics"
+    ],
+    "coarse": [
+      "models/dynamic_coarse_mmaction2/best_model.pt",
+      "models/dynamic_coarse_mmaction2/mmaction_backbone_config_flat.py",
+      "models/dynamic_coarse_mmaction2/yolo_backbone_bootstrap.pt",
+      "src/temporal_models/encoder_yolo.py",
+      "src/temporal_models/yolo_tsn.py",
+      "src/mmaction_compat.py"
+    ],
+    "fine": [
+      "models/dynamic_fine_slowonly/checkpoints/slowonly_k700-pre-r50_8xb8-8x8x1-10e_ava-kinetics-rgb_20221205-16a01c37.pth",
+      "models/dynamic_fine_slowonly/checkpoints/faster_rcnn_r50_fpn_fp16_1x_coco_20200204-d4dc1471.pth",
+      "models/dynamic_fine_slowonly/configs/detection/slowonly/slowonly_k700-pre-r50_8xb8-8x8x1-10e_ava-kinetics-rgb.py",
+      "models/dynamic_fine_slowonly/configs/detection/slowonly/slowonly_k400-pre-r50_8xb8-8x8x1-10e_ava-kinetics-rgb.py",
+      "models/dynamic_fine_slowonly/configs/_base_/default_runtime.py",
+      "models/dynamic_fine_slowonly/detector_configs/faster-rcnn_r50_fpn_2x_coco_infer.py",
+      "models/dynamic_fine_slowonly/labels/ava_label_map.txt",
+      "src/fine_action_detector.py",
+      "src/fine_slowonly_infer.py"
+    ]
+  },
+  "environment_files": [
+    "ENVIRONMENT.md",
+    "requirements_inference.txt",
+    "requirements.freeze.txt",
+    "environment.lock.yml"
+  ]
+}

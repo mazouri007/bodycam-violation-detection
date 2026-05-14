@@ -1,0 +1,15 @@
+{
+  "role": "static_violation_detector",
+  "source_run": "/root/autodl-tmp/ultralytics/runs/smoking_train/yolo26s_smoking_9602",
+  "required_for_inference": [
+    "best.pt"
+  ],
+  "bundled_for_traceability": [
+    "resolved_data.yaml",
+    "train_args.yaml",
+    "post_train_eval_summary.json",
+    "class_names.json",
+    "../../vendor/ultralytics_yolo26/ultralytics"
+  ],
+  "notes": "The best.pt file is tied to the custom yolo26-capable Ultralytics code in this workspace. The vendored ultralytics package is bundled so the model can be moved together with its architecture definitions."
+}

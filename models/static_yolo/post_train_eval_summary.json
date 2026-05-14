@@ -1,0 +1,18 @@
+{
+  "best_weights": "/root/autodl-tmp/ultralytics/runs/smoking_train/yolo26s_smoking_9602/weights/best.pt",
+  "resolved_data_yaml": "/root/autodl-tmp/ultralytics/runs/smoking_train/yolo26s_smoking_9602/resolved_data.yaml",
+  "test_metrics": {
+    "results": {
+      "metrics/precision(B)": 0.8409423236073736,
+      "metrics/recall(B)": 0.7735294117647059,
+      "metrics/mAP50(B)": 0.8373245660754215,
+      "metrics/mAP50-95(B)": 0.538767654444451,
+      "fitness": 0.538767654444451
+    },
+    "map": 0.538767654444451,
+    "map50": 0.8373245660754215,
+    "map75": 0.5781048040142713
+  },
+  "prediction_dir": "/root/autodl-tmp/ultralytics/runs/smoking_train/yolo26s_smoking_9602_predict_test",
+  "prediction_images": 133
+}

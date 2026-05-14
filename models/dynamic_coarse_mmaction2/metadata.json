@@ -1,0 +1,13 @@
+{
+  "role": "dynamic_coarse_classifier",
+  "source_checkpoint": "/root/autodl-tmp/violent/checkpoints_rwf_tsn_r50_k400/best_model.pt",
+  "source_code_root": "/root/autodl-tmp/violent/app",
+  "source_training_entry": "python -m app_simple.main",
+  "source_mmaction_config": "/root/autodl-tmp/violent/mmaction2/tsn_imagenet-pretrained-r50_8xb32-1x1x8-100e_kinetics400-rgb.py",
+  "source_yolo_bootstrap": "/root/autodl-tmp/violent/app_simple/wights/yolov8n.pt",
+  "labels": [
+    "non_fight",
+    "fight"
+  ],
+  "notes": "This is the trained coarse-recognition model requested by the user. It is a TSNWithYOLO fusion model trained through app_simple.main and should be treated as the current dynamic coarse classifier in the demo."
+}
